@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>You can use . property or ["property"] to access an object value</p>
+
+        <p id="demo"></p>
+
+        <script>
+            //create an object
+            var person={firstname:"dimedji",age:13};
+            document.getElementById("demo").innerHTML="my name is "+person.firstname+" And my age is "+person["age"];
+            
+            //built in object
+            var value=Math.abs(-20);
+            document.write(value+"<br>");
+            
+            var value = Math.acos(-1);
+                document.write(value + "<br>");
+        </script>
+    </body>
+</html>
